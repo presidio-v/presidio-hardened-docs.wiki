@@ -1,5 +1,34 @@
 # Dev Updates
 
+## Sunday, 29 March 2026 — Felix Mueller
+
+### This Week's Shipments
+
+**presidio-hardened-arch-translucency v0.5.0** - Major release with cloud billing integration, AWS on-demand pricing, and cost-aware replication analysis. CI now passes on Python 3.9–3.12. Demo includes live architectural translucency with Monte Carlo π workload.
+
+**New Hardened Toolkits Initialized**:
+- **esp32** - Embedded IoT security extensions (2689 lines)
+- **fastapi** - API security with rate limiting, redaction, CORS (1318 lines)
+- **flask** - Web security with CSRF, CVE check, session management (1382 lines)
+- **opcua** - IIoT security with anomaly detection, client/server (1786 lines)
+- **requests** - Security extensions with TLS, redaction, rate limiter (1399 lines)
+
+**url-health-check** - Initial CLI implementation for endpoint monitoring.
+
+### Key Focus Areas
+- CI/CD pipeline standardization across all toolkits
+- Security extensions (TLS, anomaly detection, CVE scanning)
+- Cost analysis and billing integration
+- Training: 18 sessions completed
+
+### Next Week
+- Stabilize new toolkit releases
+- Integrate billing across all hardened toolkits
+- Review security extension coverage
+- Begin integration testing for multi-toolkit deployments
+
+---
+
 ## presidio-hardened-arch-translucency — v0.5.0 shipped
 
 **2026-03-28 — Felix Mueller**
