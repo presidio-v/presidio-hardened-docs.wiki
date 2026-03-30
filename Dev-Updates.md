@@ -1,5 +1,35 @@
 # Dev Updates
 
+## Monday, 30 March 2026 — Felix Mueller
+
+### Weekly Dev Update
+
+**Shipments:**
+- `presidio-hardened-arch-translucency` v0.5.0 released with cloud billing integration
+- `presidio-hardened-ikigov-assess` v0.1.0 initial release
+
+**Key Commits:**
+- Added PyPI trusted publishing workflow for arch-translucency
+- Integrated v0.4.0 cost analysis into PAT demo
+- Added AWS on-demand pricing integration (v0.5.0)
+- Implemented HPA lag projection and cost-aware replication analysis
+- Fixed CI compatibility across Python 3.9–3.12
+
+**Project Status:**
+- `presidio-hardened-arch-translucency`: Active development, v0.5.0 current
+- `presidio-hardened-ikigov-assess`: Fresh release, CI hardened for Node.js 24
+- All other repos: No activity this week
+
+**Personal:**
+- Completed 19 training sessions this week
+
+**Next Week:**
+- Focus on arch-translucency v0.6.0 planning
+- Review ikigov-assess feature backlog
+- Continue CI optimization across projects
+
+---
+
 ## Sunday, 29 March 2026 — Felix Mueller
 
 **This Week's Deliveries:**
