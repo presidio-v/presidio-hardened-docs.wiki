@@ -1,5 +1,31 @@
 # Dev Updates
 
+## Monday, 06 April 2026 — Felix Mueller
+
+### Weekly Summary
+
+**Shipped:**
+- presidio-hardened-vol-asssign v0.1.0 MVP: FIS + NSGA-II + NRGA volunteer assignment CLI
+- presidio-hardened-ikigov-assess v0.7.0: EU AI Act gate-to-article mapping for high-risk systems
+
+**Key Commits:**
+- vol-asssign: Dropped Python 3.9 (EOL Oct 2025), bumped minimum to 3.10; updated CI, pyproject.toml, tests
+- ikigov-assess: Added 48-line EU AI Act compliance roadmap
+- arch-translucency: Knowledge base integration (added/reverted Karpathy-style)
+
+**Training:** 7 sessions completed this week.
+
+**Next Week:**
+- Stabilize vol-asssign v0.1.0 release
+- Continue EU AI Act compliance work
+- Review arch-translucency knowledge base approach
+
+**Quiet Repos:** esp32, fastapi, flask, opcua, requests, url-health-check
+
+**Notes:** Python 3.9 support removed across project; aligning with EOL timeline. Knowledge base work in arch-translucency needs final decision on Karpathy-style approach.
+
+---
+
 ## Monday, 30 March 2026 — Felix Mueller
 
 ### Weekly Dev Update
