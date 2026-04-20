@@ -13,6 +13,9 @@ Categories below mirror the project catalog at [presidio-group.eu/projects](http
 - **[presidio-hardened-arch-translucency](https://github.com/presidio-v/presidio-hardened-arch-translucency)**
   Performance control framework for agentic workloads in the cloud.
 
+- **presidio-hardened-ikigov-assess** *(coming soon — launching mid-2026)*
+  Framework for evaluating AI systems against governance requirements.
+
 ## Hardened Foundations — Web & API
 
 - **[presidio-hardened-requests](https://github.com/presidio-v/presidio-hardened-requests)**
@@ -39,6 +42,9 @@ Categories below mirror the project catalog at [presidio-group.eu/projects](http
 
 - **[presidio-hardened-vol-assign](https://github.com/presidio-v/presidio-hardened-vol-assign)**
   Volunteer assignment tool for catastrophic scenarios and disaster response.
+
+- **presidio-assessor** *(coming soon — in development)*
+  CLI for ISO 17021-1 aligned assessments.
 
 ## Educational & Research Projects
 
