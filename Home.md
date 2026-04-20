@@ -3,40 +3,42 @@
 Welcome to the **Presidio-v** collection of hardened, security-focused wrappers and extensions for popular libraries and platforms.
 These projects provide drop-in or component-based security enhancements — enforcing best practices like strict TLS, secret redaction, rate limiting, secure defaults, and OWASP mitigations — while keeping existing code mostly unchanged.
 
-## Core Hardened Libraries
+Categories below mirror the project catalog at [presidio-group.eu/projects](https://www.presidio-group.eu/projects/).
 
-Drop-in hardened replacements and extensions for widely used Python frameworks.
-
-- **[presidio-hardened-requests](https://github.com/presidio-v/presidio-hardened-requests)**
-  Security-hardened drop-in replacement for Python `requests` (strict TLS, secret redaction, rate limiting, CVE checks).
-
-- **[presidio-hardened-fastapi](https://github.com/presidio-v/presidio-hardened-fastapi)**
-  Hardened layer for FastAPI APIs (strict CORS, per-route rate limiting, request redaction, security headers).
-
-- **[presidio-hardened-flask](https://github.com/presidio-v/presidio-hardened-flask)**
-  Hardened enhancements for Flask apps (security headers, rate limiting, secret redaction, hardened sessions/CSRF).
-
-## Specialized & Domain Hardening
-
-Security extensions for specific protocols, platforms, and application domains.
-
-- **[presidio-hardened-opcua](https://github.com/presidio-v/presidio-hardened-opcua)**
-  Secure wrapper for OPC UA (python-opcua) in industrial IoT and smart manufacturing (enforced encryption, mutual auth, anomaly detection).
-
-- **[presidio-hardened-esp32](https://github.com/presidio-v/presidio-hardened-esp32)**
-  ESP-IDF component for ESP32 embedded IoT (hardened mbedTLS, secure NVS, flash / secure boot helpers, runtime anomaly logging).
-
-- **[presidio-hardened-arch-translucency](https://github.com/presidio-v/presidio-hardened-arch-translucency)**
-  Architectural translucency for replication decisions in Docker and Kubernetes deployments.
+## Flagship Products
 
 - **[presidio-hardened-x402](https://github.com/presidio-v/presidio-hardened-x402)**
-  Security middleware for x402 agentic payments — PII redaction, spending policy, and replay detection before blockchain commit.
+  Secure and compliant HTTP payments for AI agents operating under EU rules.
 
-- **[presidio-hardened-vol-assign](https://github.com/presidio-v/presidio-hardened-vol-assign)**
-  Multi-objective volunteer assignment for post-disaster ED staffing — FIS + NSGA-II + NRGA (Rabiei et al., ESWA 2023).
+- **[presidio-hardened-arch-translucency](https://github.com/presidio-v/presidio-hardened-arch-translucency)**
+  Performance control framework for agentic workloads in the cloud.
+
+## Hardened Foundations — Web & API
+
+- **[presidio-hardened-requests](https://github.com/presidio-v/presidio-hardened-requests)**
+  Hardened HTTP client for Python. TLS enforced, timeouts required.
+
+- **[presidio-hardened-fastapi](https://github.com/presidio-v/presidio-hardened-fastapi)**
+  Hardened middleware stack for FastAPI services.
+
+- **[presidio-hardened-flask](https://github.com/presidio-v/presidio-hardened-flask)**
+  Hardened middleware stack for Flask services.
 
 - **[presidio-hardened-angellist](https://github.com/presidio-v/presidio-hardened-angellist)**
   Security-hardened Python toolkit for the AngelList Startup/Funding Data API.
+
+## Industrial & Industry-5.0
+
+- **[presidio-hardened-opcua](https://github.com/presidio-v/presidio-hardened-opcua)**
+  Hardened OPC UA client and server, aligned to OPC UA security profiles.
+
+- **[presidio-hardened-esp32](https://github.com/presidio-v/presidio-hardened-esp32)**
+  Hardened ESP-IDF primitives for embedded systems.
+
+## Assessment & Transparency
+
+- **[presidio-hardened-vol-assign](https://github.com/presidio-v/presidio-hardened-vol-assign)**
+  Volunteer assignment tool for catastrophic scenarios and disaster response.
 
 ## Educational & Research Projects
 
