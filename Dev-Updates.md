@@ -17,12 +17,6 @@
 
 ---
 
-## Week of Monday, 13 April 2026
-
-*(Weekly update generation failed: No JSON in response: . Raw activity in /tmp/felix_weekly_raw.txt)*
-
----
-
 ## Monday, 06 April 2026 — Felix Mueller
 
 ### Weekly Summary
