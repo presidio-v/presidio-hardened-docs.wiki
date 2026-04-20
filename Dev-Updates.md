@@ -1,5 +1,22 @@
 # Dev Updates
 
+## Week of Monday, 20 April 2026
+
+**Shipped:**
+- **presidio-assessor**: Initial commit establishing source code and test suite; client assessment data excluded via .gitignore.
+- **presidio-templates**: Initial commit providing the master scaffold template for new projects.
+- **presidio-runbooks**: Initial commit containing hardening runbooks and the audit backlog.
+
+**Key Commits:**
+- **presidio-hardened-arch-translucency**: Significant expansion of Agent Skills for Claude Code and Cursor. Upgraded codeql-action from v3 to v4 to resolve Node.js 24 runner configuration errors. Added `uv.lock` tracking and `tomli` build requirements for Python 3.9/3.10 compatibility.
+
+**What's Next:**
+- Stabilize the initial releases of `presidio-assessor`, `presidio-templates`, and `presidio-runbooks` for public consumption.
+- Resolve remaining configuration issues in `presidio-hardened-arch-translucency` across all supported runners.
+- Begin initial development cycles on dormant repositories with upcoming release targets.
+
+---
+
 ## Week of Monday, 13 April 2026
 
 *(Weekly update generation failed: No JSON in response: . Raw activity in /tmp/felix_weekly_raw.txt)*
