@@ -1,5 +1,22 @@
 # Dev Updates
 
+## Week of Monday, 04 May 2026
+
+**Shipped:**
+- **presidio-hardened-eai-classificator:** Advanced publication readiness for the two-paper strategy. Completed citation tracing (Weill MIT CISR, Semantic Scholar), practitioner verification, and bootstrap CIs. Added graphical abstracts, cover letters, and locked study artifacts.
+- **presidio-hardened-zkp:** Executed camera-ready hardening for the Zero-Knowledge proof paper. Finalized the IEEE TDSC manuscript, integrated measured evaluations, and added the trusted-setup ceremony script. Updated bibliographies against authoritative sources and resolved layout overlaps.
+
+**Key Commits:**
+- `presidio-hardened-eai-classificator`: Locked Strategy B, added `publication-plan.md`, and completed manual citation lookups.
+- `presidio-hardened-zkp`: Added Fig. 1 trajectory plot, non-IID Dirichlet evaluation, and contributor instructions for the ceremony.
+
+**What is Next:**
+- Monitor `presidio-runbooks` for the weekly x402 audit scheduled for 03 May 2026.
+- Await publication feedback on the EAI and ZKP papers to proceed with final distribution.
+- Continue monitoring dormant repositories for upcoming feature branches.
+
+---
+
 ## Week of Monday, 27 April 2026
 
 **Shipped & Stabilized**
