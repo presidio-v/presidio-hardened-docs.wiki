@@ -1,5 +1,23 @@
 # Dev Updates
 
+## Week of Monday, 18 May 2026
+
+**Shipped:**
+- **presidio-assessor**: Integrated ISO 27006 composite assessment alongside ISO 17021-1, expanding criteria coverage. Consolidated `.gitignore` under `working/` and increased MLX server timeout to prevent request failures.
+
+**In Progress / Prep:**
+- **presidio-hardened-eai-classificator**: Significant progress on the AI Act compliance paper. Applied recent reviews (Nusi 2026-05-14) to split the AI Act section and fix PRISMA arithmetic. Completed submission preparation with Springer Nature table fixes and H4 schematic updates. OSF pre-registration draft is being finalized.
+
+**Next:**
+- Finalize the Springer Nature submission for the AI Act paper.
+- Complete the OSF pre-registration registration.
+- Continue refining ISO 27006 assessment logic in `presidio-assessor`.
+
+**Other:**
+- **presidio-runbooks**: Weekly x402 audit generated for 2026-05-17.
+
+---
+
 ## Week of Monday, 11 May 2026
 
 **Shipped:**
