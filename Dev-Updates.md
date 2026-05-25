@@ -1,5 +1,22 @@
 # Dev Updates
 
+## Week of Monday, 25 May 2026
+
+**Shipped:**
+- **presidio-runbooks**: Weekly x402 audit report generated (0303d0b). The audit file for 2026-05-24 has been updated with 147 new lines of compliance data.
+
+**Key Commits:**
+- `presidio-runbooks`: Added audit results for the weekly x402 security check.
+
+**What is Next:**
+- Monitor the x402 audit findings in the upcoming release cycle.
+- Investigate root causes for the new audit entries if any critical vulnerabilities are flagged.
+- Continue development on pending feature branches for other modules.
+
+*Note: No other repositories received commits this week.*
+
+---
+
 ## Week of Monday, 18 May 2026
 
 **Shipped:**
