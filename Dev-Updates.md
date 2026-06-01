@@ -1,5 +1,23 @@
 # Dev Updates
 
+## Week of Monday, 01 June 2026
+
+**Shipped:**
+- **presidio-hardened-x402-mcp:** Major milestone release (v0.1.0 to v0.1.1). This week saw the initialization of the MCP adapter, followed by rapid iteration to add CI/CD pipelines (linting, testing, SAST, secret scanning), security documentation, and PyPI trusted-publisher workflows. The repository is now ready for public registry verification.
+- **presidio-hardened-eai-classificator:** Applied feedback from the Nusi 2026-05-31 review. Updates include adversarial pre-submission review materials and revisions to the paper sections (Introduction, Methodology, Results, Evaluation).
+
+**Key Commits:**
+- `presidio-hardened-x402-mcp`: Implemented full CI security checks, added `PRESIDIO-REQ.md` for scope definition, and released v0.1.1 with canonical registry annotations.
+- `presidio-hardened-eai-classificator`: Integrated Nusi feedback into the submission package and updated the technical paper.
+- `presidio-runbooks`: Generated the weekly audit report for x402 (2026-05-31).
+
+**What is Next:**
+- Finalize the EAI Classificator submission based on the latest review cycle.
+- Monitor x402-mcp registry acceptance and prepare for v0.2.0 feature development.
+- Continue weekly security audits across the ecosystem.
+
+---
+
 ## Week of Monday, 25 May 2026
 
 **Shipped:**
