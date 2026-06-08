@@ -1,5 +1,31 @@
 # Dev Updates
 
+## Week of Monday, 08 June 2026
+
+### Shipped
+
+- **presidio-hardened-treasury**: Major release of v0.15.0 introducing durable file backends with replay verification. The week focused on completing Phase 1 of the ledger lifecycle, including the GAAP module, fair value snapshots, disclosure packs, and the lot engine. Core features like the booking loop, reconciliation tiered matcher, and policy-as-code are now integrated.
+- **presidio-hardened-ikigov-assess**: Significant expansion to v0.8.0 with EU AI Act gate-to-article mapping for high-risk systems. Added maturity trending between assessments, portfolio mode with SQLite persistence, and an MCP server for agent integration.
+- **presidio-hardened-scoutsuite**: Released v0.2.0 with Azure/GCP baselines, IAM role generation, and strict ruleset validation. CI workflows now pin Actions to commit SHAs for reproducibility.
+- **presidio-hardened-fastapi & flask**: Both frameworks hardened to v0.2.0. Removed deprecated X-XSS-Protection headers in FastAPI and added default CSRF fixes in Flask, alongside comprehensive audit remediations.
+- **presidio-hardened-requests**: Upgraded to v0.2.0 with sink redaction and pip-audit integration. Cleaned up extensive agent context scripts and templates.
+- **presidio-hardened-ai**: Scaffolded initial project structure with SDLC links, CI/CD pipelines, and CodeQL gating for public repos.
+
+### Key Commits
+
+- Treasury: `feat: durable file backends, replay-verified on open` and `feat: booking loop — match decisions become ledger events`.
+- Ikigov-Assess: `Add EU AI Act gate-to-article mapping` and `Add portfolio mode and SQLite persistence`.
+- Fastapi: `Fix: remove deprecated X-XSS-Protection header`.
+
+### What is Next
+
+- **Treasury**: Begin Phase 2 development, focusing on advanced anchoring mechanisms and cross-ledger synchronization.
+- **Ikigov-Assess**: Develop the v0.9.0 roadmap items, specifically deepening the EU AI Act compliance checks and expanding the wizard interface.
+- **Scaoutsuite**: Implement additional cloud provider rulesets (e.g., AWS CIS) and enhance the CLI for policy generation.
+- **AI**: Move from scaffolding to implementing core reasoning model logic for the local LLM backend.
+
+---
+
 ## Week of Monday, 01 June 2026
 
 **Shipped:**
