@@ -1,5 +1,26 @@
 # Dev Updates
 
+## Week of Monday, 15 June 2026
+
+**Shipped & Stabilized:**
+- **presidio-hardened-treasury**: Major milestone with v0.21.0 release. Introduced `AnchorPolicy` (confirmation depth), GL adapter contracts, and chain-source domain layers. Added 8 new ADRs (0001–0008) covering chain indexing, anchor submission, and IFRS measurement models.
+- **presidio-hardened-ikigov-assess**: Released v0.21.0 with offline signed leave-behinds and a bridge to the EAI classification v1 schema. Added NIST AI RMF content packs and remote MCP endpoint primitives.
+- **presidio-hardened-arch-translucency**: Released v0.8.0 (Beta). Added per-layer PAT calibration, Prometheus observation sources, and HPA patch emission.
+- **presidio-hardened-docs**: Published the public portfolio overview, including component metrics and project roadmaps.
+
+**Key Commits & Architecture:**
+- **presidio-evidence**: Scaffolded the evidence substrate with ADR-0001 (founder-signed) and dual-language conformance suites. Fixed SBOM CLI flags.
+- **presidio-hardened-vol-asssign**: Significant expansion with allocation extensions (FIS, sensitivity solvers) and humanitarian domain support. Added extensive experiment scripts and paper assets.
+- **presidio-hardened-ai**: Consolidated cross-suite architecture docs and verified guaranteed-output-delivery demos.
+
+**What is Next:**
+- Finalize the treasury conformance suites and GL adapter integration.
+- Advance ikigov-assess evidence-pack export and key rotation features.
+- Continue Arch-Translucency Phase 3 optimization.
+- Prepare for the next portfolio freeze cycle (Session 6: maintained alignment).
+
+---
+
 ## Week of Monday, 08 June 2026
 
 ### Shipped
