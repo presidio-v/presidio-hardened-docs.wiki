@@ -1,5 +1,26 @@
 # Dev Updates
 
+## Week of Monday, 22 June 2026
+
+### Shipped
+- **presidio-evidence**: Released v0.2.0 with Rust dependency bumps (hmac/sha2) and new signing/ref implementation.
+- **presidio-hardened-arch-translucency**: Released v0.17.0 (evidence arc) and v0.16.0 (Helm chart). Added signed SLO producer and daemon mode.
+- **presidio-hardened-scoutsuite**: Major release (0.22.0 → 0.27.0) introducing continuous assurance, remediation, and consortium interop. Added config-driven redaction and ASFF export.
+- **presidio-berlin-ecosystem**: Phase 0 foundations (SDLC, threat model) and Phase 2/3 features (GeoJSON transport, hybrid classifier, student filters) landed. ETL pipeline and web viewer deployed.
+
+### Key Commits
+- `presidio-hardened-scoutsuite`: Third arc (continuous assurance), fourth arc roadmap, and ScoutSuite 5.14.0 verification.
+- `presidio-hardened-arch-translucency`: Pat-exporter Helm chart packaging and Prometheus remote-write via hand-rolled v1.
+- `presidio-berlin-ecosystem`: Static site deploy hardened (STRATO), OVH path dropped, Wikidata refresh to candidate queue.
+
+### What's Next
+- Finalize Berlin ecosystem Phase 4 (data quality gates refinement).
+- Advance ScoutSuite to 0.28.0 (consortium interop evidence substrate).
+- Stabilize Arch Translucency v0.17.0 artifacts for production rollout.
+
+
+---
+
 ## Week of Monday, 15 June 2026
 
 **Shipped & Stabilized:**
