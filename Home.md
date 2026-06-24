@@ -76,4 +76,6 @@ Contributions, issues, and security reports welcome! See individual repo `SECURI
 
 Weekly development progress: **[Dev Updates](Dev-Updates)**.
 
+Weekly research notes: **[Research Notes](Research-Notes)**.
+
 Last updated: April 2026
