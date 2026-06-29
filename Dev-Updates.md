@@ -1,5 +1,27 @@
 # Dev Updates
 
+## Week of Monday, 29 June 2026
+
+**Shipped & Published**
+- **presidio-ikigov-assess**: Released v0.21.1 to PyPI with Trusted-Publishing infrastructure, bilingual (EN/DE) documentation, and a Springer book section. Security audit scrubbed prior to public release.
+- **presidio-hardened-ikigov-assess-private**: Preserved the v0.8.0 security audit and recorded the public-repo name scrub for compliance.
+- **presidio-visuals**: Added photoreal branded virtual backgrounds (office, yacht, chalet) and updated the preview gallery.
+- **presidio-projects-overview**: Added reproducible public portfolio export and refreshed the portfolio snapshot.
+
+**Key Commits & Progress**
+- **presidio-berlin-ecosystem**: Updated README and SECURITY.md to reference the family-wide SDLC report.
+- **presidio-hardened-docs**: Bumped SDLC report to v1.1 (2026-06-26) and raised supply-chain posture to SLSA Build L3.
+- **presidio-hardened-eai-classificator**: Archived peer reviewer reports and added the MDPI resubmission package with response letters.
+- **presidio-hardened-vol-asssign**: Repositioned the resilience paper as a standalone flagship after ATRes rejection; updated MDPI submission files.
+- **presidio-iot-telemetry**: Major milestone—scaffolded LaTeX build for the MDPI Applied Sciences manuscript, addressed all review findings (M1-M8), and added extensive code for synthetic schema and sensitivity analysis.
+
+**What's Next**
+- Finalize the MDPI Applied Sciences manuscript submission for IoT telemetry.
+- Monitor PyPI release stability for ikigov-assess v0.21.1.
+- Continue integration of the Berlin ecosystem SDLC report references.
+
+---
+
 ## Week of Monday, 22 June 2026
 
 ### Shipped
