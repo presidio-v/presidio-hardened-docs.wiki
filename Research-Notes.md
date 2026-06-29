@@ -1,5 +1,18 @@
 # Research Notes
 
+## Week of Monday, 29 June 2026
+
+**Publications tracked:** 19. **Citations:** 2747 (Google Scholar, as of 2026-06-22) (no change).
+
+No new publications observed this week.
+
+**Note (fog and edge architectures for healthcare telemetry):** Edge fog tries to be the doctor; it is merely a triage nurse who must guess the diagnosis without seeing the full chart. You are either letting the local node interpret the blurry signal or you are trusting the central hospital to read the raw data; pretending the fog is both is a classic case of putting the cart before the horse. Ultimately, the cloud is the only place where the diagnosis is legally valid, no matter how fast the nurse runs.
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 22 June 2026
 
 **Publications tracked:** 19. **Citations:** 2747 (Google Scholar, as of 2026-06-22) (no change).
