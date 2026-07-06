@@ -1,5 +1,18 @@
 # Research Notes
 
+## Week of Monday, 06 July 2026
+
+**Publications tracked:** 19. **Citations:** 2747 (Google Scholar, as of 2026-06-22) (no change).
+
+No new publications observed this week.
+
+**Note (standards and risk in adopting a new technology):** Standards are a leash only useful if you can see the dog pull; treating them as a pre-written script for a technology you haven't touched is just "garbage in, garbage out" waiting to happen. You either build the fence before the horse arrives, or you end up with a beautiful, unrideable "Pferdegeschirr" that collapses the moment speed becomes the priority.
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 29 June 2026
 
 **Publications tracked:** 19. **Citations:** 2747 (Google Scholar, as of 2026-06-22) (no change).
