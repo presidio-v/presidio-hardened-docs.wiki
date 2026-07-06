@@ -1,5 +1,26 @@
 # Dev Updates
 
+## Week of Monday, 06 July 2026
+
+**Shipped Releases:**
+- **presidio-hardened-ikigov-assess**: Released v0.22.0 with evidence sovereignty and verifiable gate certificates.
+- **presidio-hardened-arch-translucency**: Released v0.18.1, pinning family slo-reading vectors and accepting ADR-0009.
+- **presidio-evidence**: Advanced to v0.2.1 with consumer vector coverage (ikigov, treasury) and attorney clearance records.
+
+**Key Commits & Progress:**
+- **presidio-hardened-vol-asssign**: Major refactor removing extensive experiment files; added evidence-carrying allocation features (`--emit-evidence`).
+- **presidio-hardened-eai-classificator**: Integrated MDPI proof corrections and graphical abstract assets for the research paper.
+- **presidio-humboldt**: Ratified L-006 (patent posture/evidence-triggered procurement) and added L-005 (evidence privacy).
+- **presidio-projects-overview**: Updated portfolio overlay and strategy memo reflecting the closure of O3/O5.
+
+**What's Next:**
+- Finalize integration of the new evidence sovereignty features across the ecosystem.
+- Monitor the impact of the vol-asssign solver refactor on allocation performance.
+- Prepare for the next sprint of the EAI paper publication process.
+
+
+---
+
 ## Week of Monday, 29 June 2026
 
 **Shipped & Published**
