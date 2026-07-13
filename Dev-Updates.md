@@ -1,5 +1,43 @@
 # Dev Updates
 
+## Week of Monday, 13 July 2026
+
+### Shipped & Key Changes
+
+*   **presidio-evidence**: Wired the E3 accumulator microbenchmark and recorded official measurements. Added a native toxiproxy delay path and recorded OPA re-runs. Seeded the PCT-eval reproducibility baseline with an official Apple-silicon run.
+*   **presidio-berlin-ecosystem**: Remediated code scanning issues before v0.19.1. Bumped pinned CI actions and Astral's `setup-uv` to align versions.
+*   **presidio-hardened-ai**: No commits this week.
+*   **presidio-hardened-angellist**: No commits this week.
+*   **presidio-hardened-arch-translucency**: Remediated code scanning before v0.19.1. Bumped pinned CI actions and Astral's `setup-uv`. Updated demo artifacts and model logic.
+*   **presidio-hardened-bsi-sdlc**: Finalized submitted source by stripping working comments and setting contact metadata. Corrected co-author affiliation to preempt novelty objections.
+*   **presidio-hardened-crypto-channel**: Raised Python dependency minimums. Bumped multiple GitHub Actions and `setup-uv` versions.
+*   **presidio-hardened-fastapi**: Resolved CodeQL security findings. Consolidated stale Dependabot updates. Bumped `pyjwt`, `setup-uv`, and various GitHub Actions.
+*   **presidio-hardened-flask**: Bumped `codeql-action`, `pytest`, `flask`, `ruff`, and `setup-uv`. Updated artifact handling workflows.
+*   **presidio-hardened-ids**: Remediated dependency maintenance alerts. Added `MAINTENANCE.md`.
+*   **presidio-hardened-ikigov-assess**: No commits this week.
+*   **presidio-hardened-ikigov-assess-private**: No commits this week.
+*   **presidio-hardened-opcua**: Grouped CodeQL action updates. Bumped `actions/checkout`, `upload-artifact`, and `download-artifact`.
+*   **presidio-hardened-predictor**: No commits this week.
+*   **presidio-hardened-requests**: Remediated code scanning and audited dependencies. Bumped `responses`, `pytest`, `requests`, `pytest-cov`, `ruff`, and `urllib3`.
+*   **presidio-hardened-scoutsuite**: No commits this week.
+*   **presidio-hardened-treasury**: No commits this week.
+*   **presidio-hardened-vol-asssign**: Added evidence-carrying allocation features (`--emit-evidence` / `verify-evidence`). Fixed fallback to `pymoo` hypervolume when `deap` wheel omits it. Added extensive documentation and test coverage for new domains.
+*   **presidio-hardened-vuln-scanner**: No commits this week.
+*   **presidio-hardened-x402-mcp**: No commits this week.
+*   **presidio-hardened-zkp**: No commits this week.
+*   **presidio-humboldt**: No commits this week.
+*   **presidio-iot-telemetry**: Added blockchain SI paper (LA-CTL) manuscript, prototype, and Pi4 benchmark. Fixed wide-table rendering and added data-availability DOI for resubmission.
+*   **presidio-projects-overview**: Refreshed portfolio data.
+*   **presidio-runbooks**: Executed nightly vuln scans and weekly audits. Closed specific x402 false positives and won't-fixes.
+
+### What's Next
+*   Monitor the impact of the E3 accumulator benchmark results on PCT-eval.
+*   Track the Berlin ecosystem v0.19.1 release post-remediation.
+*   Prepare for the resubmission of the IoT Telemetry blockchain SI paper.
+*   Continue dependency synchronization across hardened repositories.
+
+---
+
 ## Week of Monday, 06 July 2026
 
 **Shipped Releases:**
