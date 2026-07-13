@@ -1,5 +1,18 @@
 # Research Notes
 
+## Week of Monday, 13 July 2026
+
+**Publications tracked:** 19. **Citations:** 2747 (Google Scholar, as of 2026-06-22) (no change).
+
+No new publications observed this week.
+
+**Note (where a security property is actually enforced):** A security property lives only where the guard can physically stop the bad thing, not where we pretend it happens. Think of a digital signature on a sealed envelope: it proves the letter wasn't tampered with in transit, but it cannot stop the thief from forging the seal at the source. We are either building a fortress that actually holds the line, or we are just polishing a broken chain and calling it "integrity."
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 06 July 2026
 
 **Publications tracked:** 19. **Citations:** 2747 (Google Scholar, as of 2026-06-22) (no change).
