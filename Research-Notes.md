@@ -1,5 +1,18 @@
 # Research Notes
 
+## Week of Monday, 12 October 2026
+
+**Publications tracked:** 22. **Citations:** 2764 (Google Scholar, as of 2026-07-20) (no change).
+
+No new publications observed this week.
+
+**Note (data minimisation at the edge):** Minimising data at the edge is like trimming a tree while the storm is already howling; you don't prune the branches, you just hope the wind doesn't snap the trunk. Either you engineer the leaf-off before the branch breaks, or you accept that the falling debris will bury the roots later. I personally refuse to call it optimisation when it is merely damage control disguised as efficiency.
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 13 July 2026
 
 **Publications tracked:** 19. **Citations:** 2747 (Google Scholar, as of 2026-06-22) (no change).
