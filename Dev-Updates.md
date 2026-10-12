@@ -1,5 +1,28 @@
 # Dev Updates
 
+## Week of Monday, 12 October 2026
+
+**Shipped:**
+- **presidio-ikigov-assess:** Released v0.28.0 with updated governance content, CI runner pins, and new book compatibility docs.
+- **presidio-hardened-arch-translucency:** Major release v0.24.2 includes the cryptography 50 fix, vLLM load harness, and comprehensive inference calibration/validation tools.
+- **presidio-hardened-vol-assign:** Significant expansion with allocation models (MIP, FIS), turbulence analysis, and a new web relief interface.
+- **presidio-humboldt:** Added P2 protocol v0.2 study protocol and recorded the first quarterly self-audit (L-007).
+- **pva-paperB:** Finalized pre-submission fixes, including cross-platform reproducibility checks and MIP optimum recording.
+
+**Key Commits:**
+- **presidio-assessor:** Added draft generation for DAkkS NC and B-WA forms from TOML files, including CLI and extensive tests.
+- **presidio-scoutsuite:** Added evidence generation for major cloud providers (AWS, Azure, GCP, OCI) and updated release workflows.
+- **presidio-hardened-treasury:** Implemented proof-carrying transactions for financial close operations.
+- **presidio-runbooks:** Added daily TLS certificate checks for screen.presidio-group.eu and expanded the weekly review script.
+
+**What is Next:**
+- Continue development on the **presidio-assessor** draft forms.
+- Advance **presidio-hardened-arch-translucency** Inference Arc Phase 1f (price layouts).
+- Finalize **presidio-humboldt** ledger entries for the next quarterly audit.
+- Proceed with **pva-paperB** submission preparations.
+
+---
+
 ## Week of Monday, 13 July 2026
 
 ### Shipped & Key Changes
