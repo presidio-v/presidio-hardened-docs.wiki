@@ -1,5 +1,18 @@
 # Research Notes
 
+## Week of Monday, 19 October 2026
+
+**Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (-9 since last week).
+
+No new publications observed this week.
+
+**Note (the gap between ISMS policy and operational practice):** The ISMS policy is a beautifully rendered map that nobody walks the terrain of. Imagine a captain meticulously drafting a course for a ship while the crew argues over which knot to tie to keep the mast upright; the captain's chart remains pristine while the vessel drifts toward the rocks because the crew has no authority to change the map. We either grant the operational team the power to rewrite the rules in real time, or we accept that the policy is a decorative artifact.
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 12 October 2026
 
 **Publications tracked:** 22. **Citations:** 2764 (Google Scholar, as of 2026-07-20) (no change).
