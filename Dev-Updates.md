@@ -1,5 +1,32 @@
 # Dev Updates
 
+## Week of Monday, 19 October 2026
+
+**Shipped:**
+- **presidio-evidence v0.4.0**: Released with new ADRs (0005 numeric encoding, 0006 gate-certificate identity) and expanded conformance tests. The x402 binding is deferred to v0.5.0.
+- **presidio-hardened-ai**: Major update for v0.31.0 including legacy ledger fixtures, strict canonical JSON hashing, and new provenance/evidence reporting. Includes migration docs and updated schemas.
+- **presidio-hardened-arch-translucency v0.25.0**: Released with new Inference Arc capabilities (H4, energy measurement, price layouts) and gate certificate verification.
+- **presidio-hardened-ikigov-assess v0.29.0**: Released with gate-certificate identity exposure and updated requirements.
+- **presidio-hardened-opcua v0.2.0**: Released with chunk/message limits to mitigate CVE-2022-25304.
+- **presidio-hardened-scoutsuite v0.30.0**: Released with refreshed runtime locks, signed evidence refs, and version alignment.
+- **presidio-hardened-x402-mcp v0.3.0**: Released with signed payment-decision@1 evidence from MCP gates.
+
+**Key Commits:**
+- `presidio-evidence`: Added ADRs 0005/0006, new test vectors for numeric encoding and gate certificates.
+- `presidio-hardened-ai`: Added `provenance.py`, `numeric.py`, and legacy conformance tests.
+- `presidio-hardened-arch-translucency`: Added `infer_h4.py`, `infer_energy.py`, and `gate_certificate.py`.
+- `presidio-hardened-scoutsuite`: Added `evidence.py` and updated dependency locks.
+- `presidio-projects-overview`: Automated daily portfolio refresh and public sync guard.
+- `presidio-runbooks`: Added PR audit scripts, lesson generation, and ground briefs.
+
+**What is Next:**
+- Integrate x402 bindings into `presidio-evidence` v0.5.0.
+- Continue Inference Arc development in `presidio-hardened-arch-translucency`.
+- Advance ground briefs and agent learning loops in `presidio-runbooks`.
+- Finalize legacy ledger migration in `presidio-hardened-ai`.
+
+---
+
 ## Week of Monday, 12 October 2026
 
 **Shipped:**
