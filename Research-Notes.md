@@ -1,5 +1,18 @@
 # Research Notes
 
+## Week of Monday, 26 October 2026
+
+**Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
+
+No new publications observed this week.
+
+**Note (governance, risk and compliance as a measurable behaviour):** GRC is not a shield you install, but a friction you engineer into the workflow. Imagine a factory floor where the safety rails are not bolted to the ceiling but woven into the conveyor belts themselves; if the machine jams, the belt stops automatically, and the operator never sees the danger until it is already contained. You either build the restraint into the motion or you are merely hoping the guard will hold.
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 19 October 2026
 
 **Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (-9 since last week).
