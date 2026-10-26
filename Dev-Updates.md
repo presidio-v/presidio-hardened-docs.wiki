@@ -1,5 +1,34 @@
 # Dev Updates
 
+## Week of Monday, 26 October 2026
+
+**Shipped Releases:**
+- **presidio-evidence v0.5.0**: Major release accepting ADR-0004, introducing generic private producer support, v3 schema, and numeric payload encoding. Includes fail-closed behavior for malformed input.
+- **presidio-hardened-ikigov-assess v0.29.1**: Released with updated marketing assets, user manuals, and security hardening (eMudhra root removal, lockfile updates).
+- **presidio-hardened-scoutsuite v0.30.1**: Released with AWS-only runtime enforcement, SBOM lock updates, and dependency bumps.
+- **presidio-hardened-repo**: Added support for signed source archives for source-only targets.
+- **presidio-hardened-requests v0.2.1**: Released with certifi floor and strict HTTPS upgrade/redirect handling.
+- **presidio-hardened-arch-translucency**: Released v0.26.0 (Python 3.11+), v0.25.2 (pillow 13.0.0), and v0.25.1 (eMudhra root removal).
+
+**Key Commits & Changes:**
+- **presidio-evidence**: Added extensive test vectors for v3 schema and signing (ED25519/HMAC). Updated documentation for evidence-ref-v3 subject binding.
+- **presidio-hardened-ikigov-assess**: Added marketing deck and PDF manual. Hardened against public key misuse in HMAC.
+- **presidio-hardened-scoutsuite**: Implemented runtime lock with `--no-deps` and dropped trust in compromised eMudhra root.
+- **presidio-hardened-requests**: Enforced certifi 2026.10.19 to drop eMudhra root; added tests for GHSA vulnerabilities.
+- **presidio-hardened-arch-translucency**: Dropped Python 3.10 to clear vulnerable pillow; updated strategy enums to StrEnum.
+- **presidio-hardened-x402-internal**: Lifted filelock/setuptools in screening-api lock; pinned workflow actions to SHAs.
+- **presidio-hardened-x402-mcp**: Bumped certifi, mcp, pyjwt, and opentelemetry-api past advisories.
+- **presidio-humboldt**: Updated ledger with L-013 (presidio-evidence public) and root-of-trust amendments.
+- **presidio-sales**: Updated joint sales strategy, GTM plans, and removed patent NDA rules from sales plans.
+
+**What's Next:**
+- Continue hardening evidence-bridge and screening-api dependencies.
+- Finalize public release of presidio-evidence v0.5.0 documentation and examples.
+- Monitor and address new CVEs in lockfiles across the ecosystem.
+
+
+---
+
 ## Week of Monday, 19 October 2026
 
 **Shipped:**
