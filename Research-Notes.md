@@ -1,5 +1,18 @@
 # Research Notes
 
+## Week of Monday, 02 November 2026
+
+**Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
+
+No new publications observed this week.
+
+**Note (fog and edge architectures for healthcare telemetry):** Cloud latency is a phantom limb that healthcare systems must learn to ignore; imagine a surgeon operating on a patient whose vitals are displayed on a tablet that takes three seconds to update, and the moment the anesthesia machine glitches, the screen still shows a steady green line until the cloud decides to abort the feed. We either edge the life support or we accept the delay as a feature of the architecture, because trusting a central server with a split-second decision to stop a ventilator is like betting a heart attack on a network packet that might never arrive.
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 26 October 2026
 
 **Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
