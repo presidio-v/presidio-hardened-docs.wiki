@@ -1,5 +1,11 @@
 # Dev Updates
 
+## Week of Monday, 09 November 2026
+
+*(Weekly update generation failed: timed out. Raw activity in /tmp/felix_weekly_raw.txt)*
+
+---
+
 ## Week of Monday, 02 November 2026
 
 **Shipped:**
