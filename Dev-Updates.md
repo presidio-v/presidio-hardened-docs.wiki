@@ -1,5 +1,27 @@
 # Dev Updates
 
+## Week of Monday, 16 November 2026
+
+### Shipped
+- **presidio-hardened-requests v0.3.0**: Released with Python 3.11 minimum support and updated policy requirements.
+- **presidio-hardened-x402-mcp**: Upgraded to depend on `presidio_x402` 0.15.0 (replacing local copy) and bumped OpenTelemetry.
+- **presidio-hardened-vol-assign 0.6.1**: Major release featuring the exact solution for the corrected ULPP objective, extensive audit experiments, and new allocation solvers.
+- **pva-paperB r2**: Revised for Systems (4669426) with layout fixes, graphical abstract updates, and journal-specific formatting (MDPI).
+
+### Key Commits
+- **presidio-hardened-ai**: Prepared 0.33.0 release; bumped Rust dependencies (pyo3, rand) and CI constraints.
+- **presidio-hardened-x402-internal**: Updated Coinbase KYB checklist to name Lubomira as managing director.
+- **presidio-humboldt**: Established the disclosure ledger and drafted the first re-performance sample (L-015).
+- **presidio-runbooks**: Automated daily portfolio refreshes, dependabot sweeps, and nightly vulnerability scans. Added reperformance logic for assessor #27 and x402-mcp PR #82.
+
+### What is Next
+- Finalize the 0.33.0 release for `presidio-hardened-ai`.
+- Continue reperformance cycles for remaining assessors and PRs.
+- Advance paper B to the next revision round for submission.
+- Monitor `presidio-hardened-vol-assign` experiment results for upcoming analysis.
+
+---
+
 ## Week of Monday, 09 November 2026
 
 *(Weekly update generation failed: timed out. Raw activity in /tmp/felix_weekly_raw.txt)*
