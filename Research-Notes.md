@@ -1,5 +1,18 @@
 # Research Notes
 
+## Week of Monday, 16 November 2026
+
+**Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
+
+No new publications observed this week.
+
+**Note (where a security property is actually enforced):** Security is not a property of the code you write, but of the gate that refuses to read it. Imagine a vault where the key is never given to the thief, only to the guard who stands outside the door; the thief's perfect lock is irrelevant if the guard never opens it, and the guard's own incompetence is the only flaw that matters. Thus, the system does not trust the user's promise, but rather trusts the silence of the guard when the user tries to speak.
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 02 November 2026
 
 **Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
