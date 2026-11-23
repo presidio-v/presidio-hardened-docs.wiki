@@ -1,5 +1,26 @@
 # Dev Updates
 
+## Week of Monday, 23 November 2026
+
+**Shipped:**
+- **presidio-assessor 0.6.1** released, adding B-WA focus ticks and case record backfills.
+- **presidio-hardened-scoutsuite 0.31.0** released, refining AWS-only runtime logic and dependency policies.
+- **presidio-hardened-docs** portfolio synced for mid-November 2026.
+
+**Key Commits:**
+- **presidio-assessor:** Significant expansion of `case_record.py` and redaction logic; new CLI local tooling added.
+- **presidio-runbooks:** Major overhaul of the audit loop infrastructure. Introduced hash-chained anchor logs, per-PR guides for blind re-performance, and automated scripts for packet generation and verdict recording. Added extensive launchd configurations for daily briefs and research updates.
+- **presidio-humboldt:** Progressed Study C hypotheses (L-017 to L-019), ratifying adjudication rules and anchoring loop records.
+- **pva-paperB:** Finalized Systems journal proof revisions and graphical abstract updates.
+
+**What is Next:**
+- Continue refining the audit loop mechanics in **presidio-runbooks** to ensure robust re-performance tracking.
+- Advance **presidio-humboldt** Study C design and disclosure ledger entries.
+- Monitor **presidio-assessor** for user feedback on the new case record features.
+
+
+---
+
 ## Week of Monday, 16 November 2026
 
 ### Shipped
