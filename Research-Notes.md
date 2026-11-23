@@ -1,5 +1,20 @@
 # Research Notes
 
+## Week of Monday, 23 November 2026
+
+**Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
+
+No new publications observed this week.
+
+**Note (data minimisation at the edge):** Data minimisation at the edge is not about saving bandwidth; it is about refusing to feed the central cloud with garbage that the device knows was never useful. Imagine a kitchen where the chef only takes the salt shaker back to the pantry if the soup is already too salty, leaving the rest of the ingredients to rot on the counter; you do not save the dish, you save the chef from having to clean the mess. Either you trust the local logic to discard the noise, or you build a firehose that guarantees a flooded inbox; the first path is hygiene, the second is a structural failure waiting for a breach.
+
+**Paper of the week:** *Governance-as-Code: Translating EU AI Act Technical Requirements into Executable Compliance Pipelines for Generative AI Systems* (arXiv Cornell University, 2026), https://doi.org/10.48550/arxiv.2609.20016. Governance-as-Code treats compliance not as a static document but as a runtime property that must be verified by the system itself; imagine a kitchen where the recipe is no longer a printed card on the wall but a self-correcting algorithm that halts the oven if the temperature drifts from the specification. This approach aligns perfectly with the Computational Jurisprudence lens by shifting the burden of proof from periodic audits to continuous, machine-checkable execution within the CI/CD pipeline, effectively turning legal text into executable logic. However, the paper's focus on translating static EU articles into deterministic pipelines clashes with the inherent non-determinism of generative models, creating a tension between the need for rigid Article-indexed evidence and the reality of emergent, open-ended risks. Ultimately, we must ask whether a framework designed for predictable industrial processes can truly capture the spurious correlations that define generative intelligence without simply masking the problem with false positives. *Read from the abstract.*
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 16 November 2026
 
 **Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
