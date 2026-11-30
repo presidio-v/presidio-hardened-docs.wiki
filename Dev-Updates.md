@@ -1,5 +1,25 @@
 # Dev Updates
 
+## Week of Monday, 30 November 2026
+
+### Shipped
+- **presidio-assessor**: Released v0.7.1. Major additions include `closure.py` and `closure_pdf.py` for assessing CAB corrective actions into signed NCs, plus new `moveit` and `order_sign` modules for PR handling. Documentation updated to v0.7.0.
+- **presidio-hardened-angellist**: Released v0.9.1. Added quarterly portfolio digest generation, triage decision gates, and fixes for the 2026-11-15 audit.
+- **presidio-hardened-arch-translucency**: Released v0.27.0. Signed `observed_at` in SLO evidence and updated CI dependencies.
+- **presidio-hardened-vol-assign**: Added public workflow to verify Paper A corrections on v0.5.1.
+
+### Key Commits
+- **presidio-assessor**: `90e27c4` (Assess CAB actions), `a7d5fe1` (Add pra moveit/order sign), `bc1287b` (Rename NCs in rating warnings).
+- **presidio-hardened-angellist**: `655b08a` (Fix 2026-11-15 audit), `59e09cd` (Add triage decision gate).
+- **presidio-runbooks**: Consolidated audit responses for assessor (Nov 8), angellist (Nov 15), arch-translucency (Nov 22), and x402 (Nov 1 & 29).
+
+### What is Next
+- Continue integration testing for the new `presidio-assessor` closure and moveit features.
+- Monitor angellist triage gate effectiveness in upcoming cycles.
+- Prepare for next rotation audit cycle.
+
+---
+
 ## Week of Monday, 23 November 2026
 
 **Shipped:**
