@@ -1,5 +1,20 @@
 # Research Notes
 
+## Week of Monday, 30 November 2026
+
+**Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
+
+No new publications observed this week.
+
+**Note (the gap between ISMS policy and operational practice):** The ISMS policy is a beautifully rendered map while operational practice is the messy, unmapped terrain where the vehicle actually drives. It is like a captain writing a flawless itinerary for a ship that has already run out of fuel and is currently drifting in a fog bank; the document remains perfect on paper while the crew frantically fumbles with broken compasses. You either build the vessel to match the chart or you stop pretending the chart is the ship.
+
+**Paper of the week:** *Unified Security Posture Management across Clouds using Microsoft Defender for Cloud* (International Journal of Emerging Trends in Computer Science and Information Technology, 2026), https://doi.org/10.63282/3050-9246.ijetcsit-v7i2p103. Unified Security Posture Management promises to heal the fracture between policy and practice by stitching disparate cloud controls into a single dashboard. Imagine a kitchen where every chef writes recipes in a different language; the system acts as a universal translator that forces all orders into one menu, yet it never touches the ingredients or the cooking itself. This approach mistakes the visibility of the menu for the safety of the meal, leaving the actual runtime behavior of the application unverified and the compliance claim merely a static snapshot rather than a dynamic property. Consequently, the paper leaves us with the open question of whether a centralized view can ever truly enforce the computational jurisprudence required for modern hybrid infrastructures. *Read from the abstract.*
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 23 November 2026
 
 **Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
