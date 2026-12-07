@@ -1,5 +1,25 @@
 # Dev Updates
 
+## Week of Monday, 07 December 2026
+
+**Shipped:**
+*   **presidio-deident v0.8.0:** Released with new recipient verification logic, schema consistency checks, and expectation recomputation. Added comprehensive test coverage and updated threat models.
+*   **scoutsuite-wt-120:** Enhanced evidence building to include signed findings before waivers and updated CLI/testing infrastructure.
+
+**Key Commits:**
+*   `presidio-deident`: Implemented `verify.py` and `contract.py` updates for robust recipient validation.
+*   `presidio-hardened-angellist`: Added requirements to validate LLM-extracted website data.
+*   `presidio-projects-overview`: Executed daily portfolio refresh cycles.
+*   `presidio-runbooks`: Completed weekly audit sweeps (dependabot, pip-audit, vulnerability scans) and PR audits.
+
+**What is Next:**
+*   Monitor integration of the new recipient verification flows in `presidio-deident`.
+*   Review pending PRs in `presidio-runbooks` regarding refiled fingerprints.
+*   Continue daily portfolio synchronization.
+
+
+---
+
 ## Week of Monday, 30 November 2026
 
 ### Shipped
