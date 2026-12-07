@@ -1,5 +1,18 @@
 # Research Notes
 
+## Week of Monday, 07 December 2026
+
+**Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
+
+No new publications observed this week.
+
+**Note (governance, risk and compliance as a measurable behaviour):** Governance is not a shield against risk, but the discipline of knowing exactly where the break will happen; imagine a dam where the engineers don't seal the cracks but instead install a pressure gauge that triggers an automatic release when the water rises too high, so the flood is managed by its own momentum rather than by hope. This isn't about preventing the overflow, but about ensuring the spillway is the only place the water ever touches the downstream town, which means your compliance metrics must measure the flow rate, not the integrity of the seal. You either build a wall you can inspect, or you build a valve you can turn, and trying to do both with the same budget is just expensive confusion.
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 30 November 2026
 
 **Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
