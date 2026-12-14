@@ -1,5 +1,27 @@
 # Dev Updates
 
+## Week of Monday, 14 December 2026
+
+**Shipped:**
+*   **presidio-assessor 0.7.2:** Released with signed verdict records linked to upstream evidence, weekly-review guard fixes, and dependency updates (filelock 4.3.0).
+*   **presidio-hardened-ai 0.34.0:** Released with the GOD disclosure guard (GHSA-fgrv-fv94-8c95) and sunset. Marked as archived in the portfolio.
+*   **presidio-projects-overview:** Portfolio refreshed; `presidio-hardened-ai` sunset reflected.
+
+**Key Commits:**
+*   **presidio-evidence:** Pin filelock 4.5.3 to clear advisories; added Zenodo and CITATION metadata.
+*   **presidio-hardened-ikigov-assess:** Released with i18n helper fixes and German documentation updates.
+*   **presidio-hardened-arch-translucency:** Updated cryptography requirements and filelock.
+*   **presidio-runbooks:** Weekly crypto inventory and CBOM generated; PR audit backlog items (F387-F389) addressed.
+*   **presidio-hardened-x402-internal:** Decision 3 gated attestation merged; founder decisions recorded for 2026-12-13.
+
+**What is Next:**
+*   Finalize retirement of `screen.presidio-group.eu`.
+*   Address remaining open 2026-11 audit items.
+*   Implement post-quantum cryptography policy (L-020 draft).
+*   Continue weekly hardening checks and PR audits.
+
+---
+
 ## Week of Monday, 07 December 2026
 
 **Shipped:**
