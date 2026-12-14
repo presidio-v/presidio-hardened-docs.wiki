@@ -1,5 +1,20 @@
 # Research Notes
 
+## Week of Monday, 14 December 2026
+
+**Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
+
+No new publications observed this week.
+
+**Note (fog and edge architectures for healthcare telemetry):** Fog and edge architectures do not solve the latency problem; they simply move the fog into the basement while the data center burns the house down. Imagine a surgeon operating on a patient whose vital signs are streamed through a lagging video link: the surgeon might adjust the grip based on the frozen image, but the incision is already sealed by the delayed command, turning the precision tool into a blunt instrument that merely scratches the skin. We either accept the delay as a feature of the medium or we redesign the workflow so the decision happens where the hand touches the flesh, not where the monitor sits.
+
+**Paper of the week:** *Cloud Security Posture Management for System Vulnerability in Enterprise Cloud Networks* (International Conference on Information and Communication Technology Convergence ICTC, 2026), https://doi.org/10.1109/ictc71249.2026.11796660. CSPM tools promise to seal the perimeter, yet they merely polish the glass while the house burns down. Imagine a driver who trusts a dashboard warning light to steer the car; the light flickers based on sensor noise, not road conditions, so the driver keeps swerving blindly into a wall. This paper fits the ISMS process lens by automating checks, but it misses the Computational Jurisprudence shift where compliance must be a runtime property, not a periodic audit. We are left asking whether a tool that reacts to symptoms can ever prevent the structural drift of an unverified system. *Read from the abstract.*
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 07 December 2026
 
 **Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
