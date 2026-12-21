@@ -1,5 +1,20 @@
 # Research Notes
 
+## Week of Monday, 21 December 2026
+
+**Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
+
+No new publications observed this week.
+
+**Note (standards and risk in adopting a new technology):** Standards are not safety rails but friction points that slow down the very adoption they promise to secure. Imagine trying to drive a Formula 1 car with a suspension system calibrated for a city bus; the new tech demands high-speed corners while the standard insists on a straight, pothole-free lane, forcing the vehicle to either scrap the engine or break the chassis. You do not choose between speed and compliance; you choose which dimension gets sacrificed because pretending to have both is just a polite way of admitting you have neither.
+
+**Paper of the week:** *AI-Driven Detection and Mitigation of Cloud Misconfigurations in Healthcare Systems: A Comprehensive Survey* (International Conference on Data Science for Cyber-Physical Systems Resilience using Advanced Applications ICDCA, 2026), https://doi.org/10.1109/icdca69396.2026.11620240. This paper maps the gap between policy and operational practice by proposing AI as the missing link; imagine a hospital where strict security rules exist on paper but the cloud infrastructure ignores them, so an autonomous agent scans the live environment to catch the drift before a breach occurs. While it touches the ISMS process frameworks by focusing on the execution layer, it sidesteps the deeper Computational Jurisprudence question of whether compliance can be a verifiable runtime property rather than a post-hoc audit artifact. The authors treat the AI model as a black box that magically aligns configuration with regulation, yet they never define the logic that would allow a system to prove it is compliant in real time; does the tool actually verify the law, or does it merely hope the next scan finds no errors? *Read from the abstract.*
+
+*Signed, Vladimir Stantchev*
+
+
+---
+
 ## Week of Monday, 14 December 2026
 
 **Publications tracked:** 23. **Citations:** 2755 (Google Scholar, as of 2026-10-17) (no change).
