@@ -1,5 +1,25 @@
 # Dev Updates
 
+## Week of Monday, 21 December 2026
+
+**Shipped:**
+- **presidio-hardened-x402-internal**: Released Report service version 0.10.0 and recorded the 2026-12-14 sunset deploy. Implemented Screening sunset phase 1, including registration closure and new Sunset headers. Updated API routes, error handling, and added integration tests for the sunset logic.
+- **presidio-projects-overview**: Executed daily portfolio refresh cycles for the week, updating the portfolio data and visualization assets.
+
+**Key Commits:**
+- `2facf2b`: Report service version 0.10.0 and sunset deploy record.
+- `0808f07`: Screening sunset phase 1 implementation.
+- `5b42755` through `e5fb582`: Daily portfolio refresh automation.
+
+**What is Next:**
+- Monitor the impact of the x402 sunset headers on dependent services.
+- Continue daily portfolio refresh synchronization.
+- Review pending security audit results from the presidio-runbooks nightly scans.
+
+**Note:** No other repositories had commits this week.
+
+---
+
 ## Week of Monday, 14 December 2026
 
 **Shipped:**
